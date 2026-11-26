@@ -404,6 +404,3 @@ The compiled executable will be located in `dist/HandwritingAI/HandwritingAI.exe
 ## 📄 License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
-Off Campus Code
-6AZN8B
